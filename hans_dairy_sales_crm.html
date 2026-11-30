@@ -43,4 +43,4 @@ function exportData(){let a=document.createElement('a');a.href=URL.createObjectU
 function importData(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let d=JSON.parse(r.result);if(!d.customers||!d.visits||!d.orders||!d.photos)throw Error();db=d;save();render();alert('Backup imported.')}catch{alert('Invalid CRM backup file.')}};r.readAsText(f);e.target.value=''}
 render();
 </script></body></html>
-"initial web upload"
+initial web upload
